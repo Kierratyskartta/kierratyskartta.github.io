@@ -178,22 +178,6 @@ img {
     border-color: transparent
 }
 
-.badge.soon {
-    display: inline-block;
-    background: var(--brand-ink);
-    color: var(--brand);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 10px 14px;
-    font-weight: 600
-}
-
-.dark .badge.soon {
-    background: rgba(255, 255, 255, .08);
-    color: var(--text);
-    border-color: var(--border)
-}
-
 .screenshot {
     margin: 30px auto 10px;;
     border-radius: 16px;
